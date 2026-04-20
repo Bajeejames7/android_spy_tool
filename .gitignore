@@ -1,0 +1,20 @@
+# Python build artifacts
+windows-client/build/
+windows-client/dist/
+windows-client/__pycache__/
+windows-client/*.spec
+
+# Scrcpy zip (large binary, already extracted)
+scrcpy-win64-v3.3.4.zip
+
+# Android build outputs
+android-app/.gradle/
+android-app/app/build/
+android-app/local.properties
+android-app/.idea/
+
+# Misc
+*.pyc
+*.pyo
+Thumbs.db
+.DS_Store
